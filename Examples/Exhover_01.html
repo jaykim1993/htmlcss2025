@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        .navi li{
+            display: inline-block;
+            margin: 25px;
+            margin-left: 40px;
+            padding-bottom: 15px;
+            transition: 0.2s;
+        }
+        .navi li a{
+            background-color: white;
+            text-decoration: none;
+            color: black;
+            font-size: 30px;
+            cursor: pointer;
+            /* transition: 변화가 일어날때마다 부드럽게 에니메이션처럼 보여주는 설정 */
+            /* all: 색상, 크기, 위치, 테두리 등등 모든 속성 변화에 적용
+            ease: 애니메이션 속도 곡선(느리게 시작 느리게 종료) */
+            transition: all 0.3s ease;
+        }
+        .navi li a:hover{
+            color: dodgerblue;
+            border-bottom: 3px solid red ;
+        }
+    </style>
+</head>
+<body>
+    <ul class="navi">
+        <li><a href="#">HTML/CSS</a></li>
+        <li><a href="#">jQeury</a></li>
+        <li><a href="#">WordPress</a></li>
+        <li><a href="#">Photoshop</a></li>
+        <li><a href="#">Illustrator</a></li>
+        <li><a href="#">Enrolment</a></li>
+    </ul>
+</body>
+</html>

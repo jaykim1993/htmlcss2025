@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>설문조사</title>
+</head>
+<body>
+    <h2>간단한 설문</h2>
+    <form action="" method="">
+        <label>좋아하는 과일 선택:</label>
+        <select>
+            <option value="" disabled selected>선택하세요</option>
+            <option value="사과">사과</option>
+            <option value="바나나">바나나</option>
+            <option value="딸기">딸기</option>
+            <option value="포도">포도</option>
+        </select>
+        <br/>
+        <label>좋아하는 음료 선택:</label>
+        <input list="drink"/>
+        <datalist id="drink">
+            <option value="콜라">콜라</option>
+            <option value="사이다">사이다</option>
+            <option value="쥬스">쥬스</option>
+            <option value="커피">커피</option>
+        </datalist>
+        <br/>
+        <span>취미(복수 선택 가능):</span>
+        <input type="checkbox" name="hhobby" value="독서" id="ho1">
+        <label for="ho1">독서</label>
+        <input type="checkbox" name="hhobby" value="운동" id="ho2">
+        <label for="ho2">운동</label>
+        <input type="checkbox" name="hhobby" value="음악" id="ho3">
+        <label for="ho3">음악</label>
+        <input type="checkbox" name="hhobby" value="여행" id="ho4">
+        <label for="ho4">여행</label>
+        </br>
+        <span>성별 선택:</span>
+        <input type="radio" name="gender" id="male" value="남">
+        <label for="male">남성</label>
+        <input type="radio" name="gender" id="female" value="여">
+        <label for="female">여성</label>
+        </br>
+        <label for="comment">추가의견:</label><br/>
+        <textarea rows="10" cols="40" placeholder="의견을 입력하세요" id="comment"></textarea>
+    </form>
+</body>
+</html>

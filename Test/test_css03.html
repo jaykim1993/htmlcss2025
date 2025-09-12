@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+<meta charset="UTF-8" />
+<title>CSS 핵심이론(선택자, 적용우선순위)</title>
+<style>
+     /* div 아래 자식 자손 모든 span 다 서식 적용됨 */
+    div span{
+        background-color: yellow;
+    }
+    /* div 자식 중 p 태그의 span 자식만 적용
+       (부모보다 우선권이 커서 윗 서식이 안 먹힘) */
+    div > p span{
+        background-color: aqua;
+    }
+    /* div 자식/자손 모든 p 태그의 span 자식만 적용
+        (우선순위가 가장 큰걸로 보임) */
+    div  p span{
+        background-color: red;
+    }
+
+</style>
+</head>
+
+<body>
+    <div>
+        <span>css</span>
+        <p>문장 <span>연습</span></p>
+        <div class="test">관리</div>
+        <ul>
+            <li>
+                <p><span>복습</span></p>
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>

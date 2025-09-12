@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exlayout_01</title>
+    <style>
+        .container{
+            width: 1200px;
+            border: 1px solid red;
+            margin: 0 auto;
+        }
+        /* header css */
+        .container header{
+            background-color: skyblue;
+            height: 100px;
+        }
+        /* nav css */
+        .container nav{
+            background-color: lightgray;
+            height: 100px;
+        }
+        /* section css */
+        .container section{
+            background-color: yellowgreen;
+            height: 500px;
+            width: 900px;
+            float: left;
+        }
+        /* article css */
+        .container section article{
+            background-color: lightcoral;
+            height: 200px;
+            width: 100%;
+            float: left;
+            margin-top: 500px;
+        }
+        /* aside css */
+        .container aside{
+            background-color: lightseagreen;
+            height: 700px;
+            width: 300px;
+            float: right;
+        }
+        /* footer css */
+        .container footer{
+            background-color: skyblue;
+            height: 100px;
+            /* asdie의 float값을 상속받았기 때문에 footer출력이 안됨 */
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 머리글 부분(로고, 로그인, 검색..) -->
+        <header></header>
+        <nav></nav>
+        <!-- 컨텐츠별 영역 -->
+        <section>
+        <article></article>
+        </section>
+        <aside></aside>
+        <!-- 바닥글, 작성자의 정보 -->
+        <footer>
+        </footer>
+    </div>
+</body>
+</html>

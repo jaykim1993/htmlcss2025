@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>리빙&트리</title>
+    <style>
+        body, ul, li{
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            color: #333;
+        }
+        h1{
+            margin-left: 20px;
+        }
+        a{
+            text-decoration: none;
+            color: #333;
+        }
+       .menu_wrap{
+            width: 90%;
+            margin: 0 auto;
+            
+        }
+        .dep1{
+            display: flex;
+            /* background-color: blue; */
+            justify-content: space-around;
+        }
+        .dep1 > li{
+            margin-top: 20px;
+            width: 120px;
+        }
+        .dep1 > li > a{
+            display: block;
+            padding: 5px 0;
+            width: 60px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .dep1 > li:hover > a{
+            border-bottom: 1px solid #333;
+        }
+        .dep2 > li > a{
+            display: block;
+            color: #707070;
+            padding: 5px 0;
+            text-align: center;
+        }
+        .dep2{
+            display: none;
+            margin-top: 40px;
+        }
+        .dep1 > li:hover .dep2{
+            display: block;
+        }
+        .dep2 a:hover{
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Living.html</h1>
+    <div class="menu_wrap">
+        <ul class="dep1">
+            <li>
+                <a href="#">모듬전</a>
+            </li>
+            <li>
+                <a href="#">1+1</a>
+            </li>
+            <li>
+                <a href="#">리빙박스</a>
+                <ul class="dep2">
+                    <li><a href="#">파스텔리빙박스</a></li>
+                    <li><a href="#">무빙리빙박스</a></li>
+                    <li><a href="#">펠리컨리빙박스</a></li>
+                    <li><a href="#">오픈도어수납합</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">서랍장</a>
+                <ul class="dep2">
+                    <li><a href="#">파스텔리빙박스</a></li>
+                    <li><a href="#">무빙리빙박스</a></li>
+                    <li><a href="#">펠리컨리빙박스</a></li>
+                    <li><a href="#">오픈도어수납합</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">기타용품</a>
+            </li>
+            <li>
+                <a href="#">부속제품</a>
+            </li>
+    </div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exhover_02</title>
+</head>
+<style>
+    *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    }
+    body{ 
+        background-color: antiquewhite;
+        font-family: arial, sans-serif;
+    }
+    .menu{
+        margin: 0 auto;
+        margin-top: 100px;
+        width: 1200px;
+        height: 100px;
+        border: 1px solid #8d8d8d;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .menu ul{
+        display: flex;
+        justify-content: center;
+        gap: 60px;
+        line-height: 100px;
+    }
+    .menu li{
+        list-style: none;
+        }
+    .menu li a {
+        text-decoration: none;
+        color: #333;
+        font-size: 20px;
+        transition: 0.2s;
+    }
+    .menu li a:hover {
+        color: #007bff;
+    }
+</style>
+<body>
+    <nav class="menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Enrolment</a></li>
+        </ul>
+    </nav>
+</body>
+</html>

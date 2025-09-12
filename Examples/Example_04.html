@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example04</title>
+    <style>
+        .hobby_wrap{
+            width: 200px;
+            border: 1px solid red;
+            margin: 0 auto; /* 화면의 정가운데로 이동 */
+        }
+    </style>
+</head>
+<body>
+    <div class="hobby_wrap">
+        <h1>관심 분야 선택</h1>
+        <form action="" method="">
+            <ul>
+                <li>
+                    <input type="checkbox" name="hobby[]" id="web" />
+                    <label for="web">웹 개발</label>
+                </li>
+                <li>
+                    <input type="checkbox" name="hobby[]" id="ai" />
+                    <label for="ai">인공지능</label>
+                </li>
+                <li>
+                    <input type="checkbox" name="hobby[]" id="game" />
+                    <label for="game">게임 개발</label>
+                </li>
+                <li>
+                    <input type="checkbox" name="hobby[]" id="data" />
+                    <label for="data">데이터 분석</label>
+                </li>
+            </ul>
+            <input type="submit" value="선택 완료"/>
+            <!-- <button> : input 보다는 버튼 생성에 많이 쓰이는 추세 -->
+            <button type="button">
+                <img src="images/i-sns-kakao.svg" alt="카카오" /> 저장하기
+            </button>
+        </form>
+    </div>
+</body>
+</html>

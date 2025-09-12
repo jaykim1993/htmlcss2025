@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kmong</title>
+     <!-- Font Awesome CDN 추가 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+  <style>
+    /* 전체 틀 css */
+    *{
+    box-sizing: border-box;
+    }
+    body{
+        background-color:#ddd;
+    }
+    .kmong{
+        width: 500px;
+        height: 600px;
+        background-color: white;
+        margin: 50px auto;
+        border: 1px solid #3333338e;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        position: relative;
+    }
+    /* 제목 css */
+    .kmong h3{
+        text-align: center;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 40px;
+        color: #444
+    }
+    /* 나가기 버튼 css */
+    .kmong .x_button button{
+        position: absolute;
+        top: 28px;
+        left: 89%;
+        border: none;
+        background-color: transparent;
+        color: #444;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 18px;
+    }
+    .kmong .x_button button:hover{
+        font-weight: bold;
+        color: #333;
+    }
+    /* 본문 ul li css */
+    .kmong ul{
+        list-style: none;
+        padding: 0 40px;
+    }
+    .kmong ul li{
+        margin-bottom: 20px;
+    }
+    /* input 박스 css */
+    .input_icon input{
+        width: 100%;
+        height: 40px;
+        margin-bottom: 10px;
+        padding-left: 10px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 14px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    /* 로그인 버튼 css */
+    .log_button button{
+        width: 100%;
+        height: 45px;
+        background-color: #60c700a9;
+        border: none;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        color: #444;
+        font-size: 15px;
+        font-weight: bold;
+        margin-top: 10px;
+        cursor: pointer;
+    }
+    .log_button button a{
+        text-decoration: none;
+        color: #444;
+    }
+    .log_button button:hover{
+        background-color: #60c700;
+        color: white;
+        transition: 0.3s ease;
+    }
+    .checkbox_login{
+        display: inline;
+        font-size: 12px;
+        color: #555;
+    }
+    .checkbox_login a{
+        float: right;
+        text-decoration: none;
+        color: #555;
+        margin-top: 5px;
+    }
+    /* sns 간편 로그인 박스 css */
+    .sns_login{
+        width: 100%;
+        height: 120px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        margin-top: 20px;
+        margin-bottom: 10px;
+        background-color: white;
+    }
+    .sns_login p{
+        padding-left: 10px;
+        font-size: 12px;
+        font-weight: bold;
+        color: #444;
+        margin-top: 10px;
+    }
+    .sns_icon {
+        display: flex;
+        justify-content: center;
+    }
+    .sns_login a{
+        text-align: center;
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        border: none;
+        font-size: 28px;
+        text-decoration: none;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        color: #fff;
+        background-color: #60c700a9;
+        cursor: pointer;
+        margin: 7px 8px;
+        transition: 0.3s
+    }
+    .sns_login a:hover {
+        background-color: #60c700;
+        transition: 0.3s
+    }
+    /* 회원가입 버튼 css */
+    .checkbox_join button{
+        width: 100%;
+        height: 45px;
+        background-color: #ddd;
+        border: 0;
+        border-radius: 5px;
+        font-size: 15px;
+        font-weight: bold;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        cursor: pointer;
+        margin-top: 15px;
+    }
+    .checkbox_join button a{
+        text-decoration: none;
+        color: #333333a4;
+    }
+    .checkbox_join button:hover{
+        background-color: #444444b6;
+        font-weight: bold;
+        color: white;
+        transition: 0.3s;
+    }
+    /* 가입 시 10만원 쿠폰팩 안내 css */
+    #couponpack_message{
+        display: block;
+        text-align: center;
+        font-size: 12px;
+        color: #555555a6;
+        margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+    <!-- 전체 틀 -->
+    <div class="kmong">
+        <div class="x_button">
+            <button type="button" onclick="document.querySelector('.kmong').style.display='none'" title="나가기"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <form action="#" method="post">
+            <!-- 제목 -->
+            <h3 title="크몽 로고">kmong</h3>
+            <!-- 본문 -->
+            <ul>
+                <li>
+                    <!-- 이메일 / 비밀번호 입력란 -->
+                    <div class="input_icon">
+                        <input type="email" id="usermail" title="이메일 입력란" placeholder="이메일을 입력해 주세요."><br>
+                        <input type="password" id="userpw" title="비밀번호 입력란" placeholder="비밀번호를 입력해 주세요.">
+                    </div>
+                    <!-- 로그인 버튼 -->
+                    <div class="log_button">
+                        <button type="submit" title="로그인 버튼">로그인</button>
+                    </div>
+                </li>
+            </ul>
+        </form>
+        <ul>
+            <li>
+            <!-- 로그인 상태 유지 체크박스 & 아이디/비밀번호 찾기 링크 -->
+                <div class="checkbox_login">
+                    <input type="checkbox" id="login_check" title="로그인 상태 유지 체크박스">
+                    <label for="login_check" title="로그인 상태 유지 체크박스">로그인 상태 유지</label>
+                    <a id="find_id" title="아이디/비밀번호 찾기 링크" target="_blank" href="https://support.kmong.com/hc/ko/articles/900001982846--%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%95%84%EC%9D%B4%EB%94%94%EC%99%80-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%B0%BE%EB%82%98%EC%9A%94">아이디/비밀번호 찾기</a>
+                </div>
+                <!-- sns 간편 로그인 링크 박스 -->
+                <div class="sns_login">
+                    <p title="SNS 간편 로그인박스">SNS 간편 로그인</p>
+                    <div class="sns_icon">
+                        <a href="https://www.line.me" target="_blank" title="라인 바로가기"><i class="fa-brands fa-line"></i></a>
+                        <a href="https://www.whatsapp.com" target="_blank" title="왓챕 바로가기"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com" target="_blank" title="페이스북 바로가기"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.google.com" target="_blank" title="구글 바로가기"><i class="fa-brands fa-google"></i></a>
+                        <a href="https://www.apple.com" target="_blank" title="애플 바로가기"><i class="fa-brands fa-apple"></i></a>
+                    </div>
+                </div>
+                <!-- 회원가입 버튼 -->
+                <div class="checkbox_join">
+                    <button type="button" title="회원가입 버튼">회원가입</button>
+                </div>
+                <label id="couponpack_message" title="가입 시 10만원 쿠폰팩 안내">회원가입 하면 <b>10만원 쿠폰팩</b>을 드려요!</label>
+            </li>
+        </ul>  
+    </div>
+    <!-- 아이콘 이미지 border-radius 50 -->
+</body>
+</html>

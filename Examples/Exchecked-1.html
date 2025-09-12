@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>노션 선생님 checkbox</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <style>
+         form {
+        width: 200px;
+        margin: 50px auto;
+      }
+      /* 체크박스 숨기기 */
+      form input[type="checkbox"]{
+        display:none;
+      }
+      /* 새롭게 체크박스를 만들기
+         label 앞에 input이 존재하기 때문에 before가상 클래스 사용
+         존재하지 않는 가상의 태그에 내가 원하는 그림을 도화지위에
+         그리는 방식
+      */
+      form label::before{
+        /* 폰트 어썸으로 체크박스 변경시 반드시 
+           font-family:'Font Awesome 5 Free' 작성 할것 */
+        content: '\f00c'; /* 체크 아이콘 */
+        font-family: 'Font Awesome 5 Free';
+        font-weight: 900;
+        border:1px solid #333;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        margin-right: 5px;
+        font-size: 13px;
+        display: block;
+        text-align: center;
+        line-height: 20px;
+        /* 배경을 무색 */
+        color:transparent;
+      } 
+      label{
+        display: flex;
+        /* 세로로 가운데 정렬 */
+        align-items: center;
+        cursor: pointer;
+      }  
+     /* checked => input만 가질 수 있는 가상클래스 */
+      /* input의 checkbox를 체크하면 label의 before 가상 클래스의
+         색이 변경되어야 함
+      */
+      form input[type="checkbox"]:checked + label::before{
+        background-color: crimson;
+        color:white;
+        /* 선 투명 */
+        border-color:transparent;
+      }
+    </style>
+    </head>
+    <body>
+        <form>
+      <input type="checkbox" id="html" />
+      <label for="html">HTML</label>
+
+      <input type="checkbox" id="css" />
+      <label for="css">CSS</label>
+
+      <input type="checkbox" id="jq" />
+      <label for="jq">jQuery</label>
+
+      <input type="checkbox" id="react" />
+      <label for="react">React</label>
+    </form>
+    </body>

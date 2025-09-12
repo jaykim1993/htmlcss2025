@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>부모 자식이 정확한 ul li 이용한 메뉴 출력</title>
+    <style>
+        /* 기초 세팅 값 */
+        body, ul, li{
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            color: black;
+        }
+        /* a태그 세팅 */
+        a{
+            text-decoration: none;
+            color: black;
+            padding: 10px 0;
+        }
+        /* display: flex로 작성할 예정 */
+        /* 1차 메뉴 dep1 가로배치 */
+        .dep1{
+            display: flex;
+        }
+        /* dep1 li css */
+        /* 꺽쇠 사용하기는 dep1 > li = 자식인 li만 적용
+            dep2 li도 존재하기때문에 적용 되지 않기 위함 */
+        .dep1 > li{
+            /* 부모에 flex되었고 자식에 동등한 너비값으로 주기해 flex: 1 */
+            flex: 1;
+            text-align: center;
+        }
+        .menu_wrap{
+            width: 480px;
+            margin: 0 auto;
+            /* border: 1px solid red; */
+        }
+        /* display: block 
+            li와 같은 크기로 a태그 영역 확장*/
+        .dep1 > li > a{
+            display: block;
+            padding: 5px 0;
+        }
+        /* dep1(1차메뉴) 호버 
+            꺽쇠 이용은 자식 이하의 li와 a에게 적용되기 않게 하기 위함*/
+        .dep1 > li:hover > a{
+            color: #ddd;
+            background-color: purple;
+        }
+        
+
+        /* 2차 메뉴 dep2 의 스타일 지정 */
+        .dep2 > li > a{
+            display: block;
+            padding: 5px 0;
+        }
+        .dep2{
+            /* 2차 메뉴 보이지 않게 하기 */
+            /* display: none; */
+            background-color: pink;
+        }
+        /* dep1(1차메뉴) 호버 시 밑에  dep2(2차메뉴) 박스 나오게 하기 */
+        .dep1 > li:hover .dep2{
+            display: block;
+        }
+        /* 선택 시 특정 메뉴 선택 지정 */
+        .dep2 a:hover{
+            background-color: purple;
+            color: #ddd;
+        }
+    </style>
+</head>
+<body>
+    <!-- 부모 자식이 정확한 ul -> li 이용한 메뉴 출력 -->
+    <div class="menu_wrap">
+        <!-- dep1 -->
+         <ul class="dep1">
+            <!-- ul은 li자식만 허용 -->
+             <li>
+                <a href="#">menu1</a>
+                <!-- dep2 ul -> li -->
+                 <ul class="dep2">
+                    <li><a href="#">submenu-1</a></li>
+                    <li><a href="#">submenu-2</a></li>
+                    <li><a href="#">submenu-3</a></li>
+                    <li><a href="#">submenu-4</a></li>
+                 </ul>
+             </li>
+             <li>
+                <a href="#">menu2</a>
+                <!-- dep2 ul -> li -->
+                 <ul class="dep2">
+                    <li><a href="#">submenu-1</a></li>
+                    <li><a href="#">submenu-2</a></li>
+                    <li><a href="#">submenu-3</a></li>
+                    <li><a href="#">submenu-4</a></li>
+                 </ul>
+             </li>
+             <li>
+                <a href="#">menu3</a>
+                <!-- dep2 ul -> li -->
+                 <ul class="dep2">
+                    <li><a href="#">submenu-1</a></li>
+                    <li><a href="#">submenu-2</a></li>
+                    <li><a href="#">submenu-3</a></li>
+                    <li><a href="#">submenu-4</a></li>
+                 </ul>
+             </li>
+             <li>
+                <a href="#">menu4</a>
+                <!-- dep2 ul -> li -->
+                 <ul class="dep2">
+                    <li><a href="#">submenu-1</a></li>
+                    <li><a href="#">submenu-2</a></li>
+                    <li><a href="#">submenu-3</a></li>
+                    <li><a href="#">submenu-4</a></li>
+                 </ul>
+             </li>
+         </ul>
+    </div>
+</body>
+</html>

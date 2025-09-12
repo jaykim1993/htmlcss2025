@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가로로 펼쳐지는 드롭다운 박스</title>
+    <style>
+        
+        body, ul, li{
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        a{
+            text-decoration: none;
+            color: black;
+             display: block;
+            line-height: 70px;
+            text-align: center;
+        }
+        a:hover{
+            background-color: blue;
+            color: white;
+        }
+        .menu_wrap{
+            width: 400px;
+            margin: 0 auto;
+        }
+        /* 1차 메뉴 css*/
+        .dep1{
+            display: flex;
+            /* flex로 세로 배치 */
+            flex-direction: column;
+            width: 150px;
+            background-color: #ccc;
+        }
+        /* 2차 메뉴 이동을 위해 포지션 이용, 부모요소(dep1 > li)에 작성 */
+        .dep1 > li{
+            position: relative;
+        }
+        .dep1 
+        /* 2차 메뉴 css*/
+        .dep2{
+            /* 위치 이동, 부모 li와 같이 포지션 지정 */
+            position: absolute;
+            top: 0;
+            left: 100%;
+            width: 150px;
+            background-color: #ccc;
+            /* 메뉴 숨김 */
+            display: none;
+        }
+        /* 2차 메뉴 보이는 호버 */
+         .dep1 > li:hover .dep2{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu_wrap">
+        <ul class="dep1">
+            <li>
+                <a href="#">웹 개발</a>
+                <ul class="dep2">
+                    <li><a href="#">HTML/CSS</a></li>
+                    <li><a href="#">JavaScript</a></li>
+                    <li><a href="#">React</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">백엔드</a>
+                <ul class="dep2">
+                    <li><a href="#">C#</a></li>
+                    <li><a href="#">C++</a></li>
+                    <li><a href="#">Scratch</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">게임개발</a>
+                <ul class="dep2">
+                    <li><a href="#">Java</a></li>
+                    <li><a href="#">Spring</a></li>
+                    <li><a href="#">Python</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>

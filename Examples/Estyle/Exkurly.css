@@ -1,0 +1,205 @@
+@charset "UTF-8";
+/* body css */
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    padding: 0 20px;
+    background-color: azure;
+}
+h2{
+    text-align: center;
+    color: #333;
+    margin: 40px;
+    font-weight: 450;
+}
+form{
+    background-color: azure;
+    padding: 0;
+    width: 700px;
+    margin: 0 auto;
+}
+
+/* fieldset css */
+fieldset {
+    border: none;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+#top_line{
+    border: none;
+    border-top: 2px solid #333;
+    width: 700px;
+    margin: none;
+}
+#middle_line{
+    border: none;
+    border-top: 1px solid #333;
+    width: 700px;
+    margin: none;
+}
+/* 본문 세부 css */
+/* ul css */
+ul{
+    list-style: none;
+    padding: 0;
+}
+ul li{
+    margin-bottom: 20px;
+}
+ul li .title{
+    display: inline-block;
+    width: 150px;
+    font-size: 15px;
+    color: #333;
+}
+ul li input[type="text"], input[type="email"], 
+input[type="password"]{
+    display: inline-block;
+    width: 300px;
+    padding: 12px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-indent: 4px;
+}
+ul .half_width input[type="email"]{
+    width: 139.5px;
+    text-indent: 4px;
+}
+ul li select{
+    display: inline-block;
+    width: 139.5px;
+    padding: 12px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #333333b0;
+}
+ul li .margin_letter{
+    margin-left: 150px;
+}
+ul li .star{
+    color: #fd5a5a;
+}
+ul li .birth input[type="text"]{
+    width: 90px;
+    margin-right: 10px;
+    text-align: center;
+}
+/* 본문 내 버튼 css */
+ul li button[id="button_phone"]{
+    padding: 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    vertical-align: middle;
+    color: #333333b0;
+    cursor: pointer;
+}
+ul li button[id="button_add"]{
+    padding: 10px 125px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    vertical-align: middle;
+    color: #333333b0;
+    cursor: pointer;
+}
+ul li button:hover{
+    background-color: #f0f0f0;
+    font-weight: bold;
+}
+
+/* 이용약관 css */
+.agreement ul li{
+    margin-bottom: 15px;
+}
+    /* 필수입력사항 css */
+    .small_letter1{
+        text-align: right;
+        font-size: 12px;
+        color: #fd5a5a;
+        margin-bottom: 8px;
+        display: block;
+    }
+    /* 개인정보 섹션 내 부가설명 css */
+    .small_letter2{
+        font-size: 12px;
+        color: #fd5a5a;
+        margin-left: 155px;
+        margin-top: 8px;
+    }
+    /* 이용약관 섹션 내 부가설명 css */
+    .agreement ul li .small_letter3{
+        font-size: 12px;
+        color: #fd5a5a;
+        margin-left: 178px;
+        margin-top: 8px;
+        display: block;
+    }
+    /* 이용약관 섹션 내 약관보기 css */
+    .atag{
+        color: blue;
+        text-align: end;
+    }
+    /* 이용약관 내 전체동의 css */
+    .agreement .head{
+        font-weight: 500;
+        font-size: 20px;
+        cursor: pointer;
+        text-align: center;
+    }
+    .agreement li input[type='checkbox']{
+    cursor: pointer;
+    display: none;
+    }
+    .agreement ul li label::before{
+        content: '\f111'; 
+        font-family: 'Font Awesome 6 Free';
+        /* font-weight: 9px; */
+        font-weight: 900px;
+        border:1px solid #333333b0;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        margin-right: 10px;
+        font-size: 15px;
+        display: inline-block;
+        text-align: center;
+        line-height: 20px;
+        /* 배경을 무색 */
+        color:transparent;
+        
+    }
+    .agreement ul li input[type='checkbox']:checked + label::before{
+        /* background-color: #333; */
+        background-color: #333333b0;
+        color:white;
+        /* 선 투명 */
+        border-color:transparent;
+    }
+    .agreement .margin_letter .checkbox label{
+        margin-right: 60px;
+    }
+    .agreement .margin_letter .small_letter4{
+        color: #fd5a5a;
+    }
+/* 하단 가입하기 버튼 css */
+form .btns{
+    display: flex;
+    justify-content: center;
+}
+form .btns button[type="submit"]{
+    width: 180px;
+    padding: 12px 0;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    color: #fff;
+    background-color: #5f0080;
+    cursor: pointer;
+}
+form .btns button[type="submit"]:hover{
+    background-color: #3a0059;
+}

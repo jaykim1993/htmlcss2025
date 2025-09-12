@@ -1,0 +1,33 @@
+@charset 'utf-8';
+table{
+    width: 500px;
+    /* 테이블 선 곂침 제거 */
+    border-collapse: collapse;
+    margin: 10px auto;
+    font-family: sans-serif;
+    font-size: 14px;
+    text-align: center;
+}
+caption{
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+th, td{
+    border: 1px solid #ccc;
+}
+thead th{
+    background-color: #5c5858;
+    color: wheat;
+}
+tfoot td{
+    background-color: #5c5858;
+    font-weight: bold;
+    color: wheat;
+}
+tfoot th{
+    background-color: #5c5858;
+    font-weight: bold;
+    color: wheat;
+}
+

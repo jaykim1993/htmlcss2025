@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+    <style>
+        .parent div{
+            width: 200px;
+            height: 300px;
+            float: left;
+            margin: 10px;
+            position: absolute;
+        }
+        .parent .child{
+            background-color: lightblue;
+            /* 컨텐츠 자체가 존재하지 않게 하기
+                공간 자체도 잃는다.
+            display: none; */
+            margin: 10px;
+            z-index: 20;
+        }
+        .parent .child2{
+            background-color: gold;
+            /* 컨텐츠가 보이지 않게 되지만 존재하며 자리 유지
+                0=>아예 보이지 않음 */
+            /* opacity: 0.1; */
+            margin: 30px;
+        }
+        .parent .child3{
+            background-color: lightgray;
+            /* 공간은 유지하나 존재는 없어진다 */
+            /* visibility: hidden; */
+            margin: 20px;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child"></div>
+        <div class="child2"></div>
+        <div class="child3"></div>
+    </div>
+</body>
+</html>

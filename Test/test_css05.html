@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css연습</title>
+    <style>
+        /* .parent{
+            border: 1px solid red;
+            width: 600px;
+            height: 200px;
+        }
+        .child{
+            border: 1px solid blue;
+            width: 200px;
+            height: 100px;
+        }
+        .child2{
+            border: 1px solid green;
+            width: 100px;
+            height: 50px;
+        } */
+         .box{
+            border: 1px solid red;
+            width: 400px;
+            height: 400px;
+         }
+         /* 클래스명 없이 div 부모/자식 쌓기 */
+         .box > div{
+            border: 1px solid blue;
+            width: 200px;
+            height: 200px;
+         }
+         .box > div div{
+            border: 1px solid black;
+            width: 100px;
+            height: 100px;
+         }
+    </style>
+</head>
+<body>
+    <!-- 부모/자식 연습 -->
+     <div class="box">
+        <div>
+            <div></div>
+        </div>
+     </div>
+</body>
+</html>

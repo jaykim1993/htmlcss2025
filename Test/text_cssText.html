@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프로필</title>
+    <style>
+        /* card 전체 스타일 */
+        .card{
+            background-color: azure;
+            width: 600px;
+            /* 브라우저의 가운데 */
+            margin: 20px auto;
+            padding: 30px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+            font-family: sans-serif;
+            color: #333;
+        }
+        /* 이름 id선택자 css */
+        #name{
+            color: #1a1919;
+            margin-bottom: 10px;
+        }
+        /* 자기소개 부모 -> 자식 */
+        .card p{
+            font-size: 16px;
+            line-height: 1.4em;
+            letter-spacing: 2px;
+            word-spacing: 3px;
+        }
+        /* 취미와 연락처 제목 */
+        .card h2{
+            color: #1a1919;
+            text-decoration: underline;
+            margin-top: 30px;
+        }
+        /* ul->li 목록 */
+        .card .hobby li{
+            color: #004d40;
+            margin: 5px 0;
+            list-style-type: none;
+        }
+        .card .contact li a{
+            color: #d32f2f;
+            margin: 5px 0;
+            text-decoration: none;
+        }
+        /* hover: 마우스 포인터를 올리면 서식이 변경 */
+        .card .contact li a:hover{
+            background-color: yellow;
+            text-decoration: underline;
+            font-weight: bold;
+            color: #ff5722;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1 id="name">홍길동</h1>
+        <p>안녕하세요! 저는 웹 개발을 배우고 있습니다.</p>
+        <p>안녕하세요! 저는 웹 개발을 배우고 있습니다.</p>
+        <p>안녕하세요! 저는 웹 개발을 배우고 있습니다.</p>
+
+        <h2>취미</h2>
+        <ul class="hobby">
+            <li>독서</li>
+            <li>운동</li>
+            <li>게임</li>
+        </ul>
+        
+        <h2>연락처</h2>
+        <ul class="contact">
+            <li>
+                <a href="https://www.naver.com">naver</a>
+            </li>
+            <li>
+                <a href="https://www.google.com">google</a>
+            </li>
+            <li>
+                <a href="https://www.daum.net">daum</a>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>

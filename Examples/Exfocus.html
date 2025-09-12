@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>폰트어썸 이용한 입력필드</title>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+        .info{
+            width: 400px;
+            margin: 50px auto;
+        }
+        /* item클래스 공통 css */
+        .info .item{
+            width: 300px;
+            /* input & 폰트어썸의 부모요소 */
+            position: relative;
+            margin: 10px;
+        }
+        /* input 공통 css */
+        .info .item input{
+            width: inherit;
+            height: 30px;
+            border: 1px solid gray;
+            outline: none;
+            padding-left: 40px;
+            border-radius: 3px;
+        }
+        /* 폰트어썸 공통 css => 그림아니고 글자로 취급 */
+        .info .item .fa-solid{
+            position: absolute;
+            top: 5px;
+            right: 260px;
+            color: gray;
+            font-size: 20px;
+            width: 40px;
+            height: 40px;
+            text-align: center;
+        }
+        .info .item input:focus{
+            outline: 1px solid dodgerblue;
+            /* box-shdow: x축, y축, 번짐, 색 */
+            box-shadow: 0 0 5px dodgerblue;
+            border-radius: 3px;
+            ;
+        }
+        /* 인접 선택자 */
+        .info .item input:focus + .fa-solid{
+            color: dodgerblue;
+        }
+        .info .item input::placeholder{
+            color: red;
+            font-style: italic;
+        }
+        /* input태그를 클릭하면 안에 placeholder가 사라지는 css
+            input 클릭 => focus 가상클래스 활성화 이후 placeholder css */
+        .info .item input:focus::placeholder{
+            /* visibility: hidden = 자리는 남아있으나 실제로 존재하지 않음 */
+        visibility: hidden;
+        }
+    </style>
+</head>
+<body>
+    <form class="info">
+        <div class="item">
+            <input type="text" placeholder="Your Name">
+            <i class="fa-solid fa-user"></i>
+        </div>
+        <div class="item">
+            <input type="email" placeholder="Email">
+            <i class="fa-solid fa-envelope"></i>
+        </div>
+        <div class="item">
+            <input type="tel" placeholder="Phone Number">
+            <i class="fa-solid fa-phone"></i>
+        </div>
+    </form>
+</body>
+</html>

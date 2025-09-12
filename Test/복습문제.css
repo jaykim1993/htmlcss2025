@@ -1,0 +1,83 @@
+@charset "utf-8";
+body{
+    font-family: sans-serif;
+    background-color: rgb(250, 243, 234);
+    margin: 40px;
+}
+.section form h1{
+    text-align: center;
+    color: #333;
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+/* form 형식 */
+.section form{
+    width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+/* form 내부 ul 형식 */
+.section form ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+/* form 내부 ul li 형식 */
+.section form ul li{
+    margin-bottom: 20px;
+}
+/* span CSS */
+.section form ul li span{
+    color: red;
+}
+.section form ul li label{
+    display: inline-block;
+    width: 160px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+    vertical-align: middle;
+}
+.section form ul li 
+input[type='text'], input[type='email'], 
+input[type='tel'], input[type='password']{
+    display: inline-block;
+    width: 311px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 13px;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+.section form ul li.birth input[type='text']{
+    display: inline-block;
+    width: 80px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 13px;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+/* 가입버튼 */
+.section form input[type='submit']{
+    display: block;
+    margin: 20px auto 0;
+    width: 100%;
+    background-color: rgb(167, 167, 255);
+    color: #eee;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+/* 가입버튼 hover */
+.section form input[type='submit']:hover{
+    background-color: rgb(131, 131, 255);
+    font-weight: bold;
+}

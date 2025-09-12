@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrew's Company Sign up page</title>
+    <style>
+    body{
+        background-color: aliceblue;
+        margin: 50px;
+    }
+    body h1, p{
+        text-align: center;
+        padding: 20px;
+        text-shadow: 2px 2px 5px gray;
+    }
+    form{
+        border: 1px solid #333;
+        width: 800px;
+        margin: 0 auto;
+        border-radius: 3px;
+        background-color: white;
+        font-size: 13px;
+        line-height: 3em;
+    }
+
+    form ul li{
+        list-style-type: none;
+        margin-left: 0 auto;
+    }
+    form ul li > label{
+        display: inline-block;
+        width: 180px;
+    }
+    form ul li > label{
+        font-weight: bold;
+        font-size: 14px;
+
+    }
+    /* form ul li input{
+        display: inline-block;
+    } */
+    form .inter, .gen{
+        margin-left: 180px;
+        width: 500px;
+    }
+    form .buttons{
+        text-align: center;
+    }
+    form div #button1:hover{
+        background-color: #999999;
+        color: white;
+        font-weight: bold;
+        border: none;
+    }
+    form div #button2:hover{
+        
+        background-color: rgb(255, 95, 95);
+        color: white;
+        font-weight: bold;
+        
+    }
+
+    </style>
+</head>
+<body>
+       <h1>Sign Up</h1>
+       <p>Become a member of Andrew's Company, 
+        and enjoy a variety of benefits.</p>
+
+    <form action="" method="post">
+
+            <ul>
+                <li>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" value="">
+                </li>
+                <li>
+                    <label for="id">ID</label>
+                    <input type="text" id="id" value="">
+                    </li>
+                <li>
+                    <label for="">Password</label>
+                    <input type="password" id="" value="">
+                </li>
+                <li>
+                    <label for="">Confirm Password</label>
+                    <input type="password" id="" value="">
+                </li>
+                <li>
+                    <label for="">Mobile</label>
+                    <select id="selection">
+                        <option value="" selected>010</option>
+                        <option value="011">011</option>
+                        <option value="016">016</option>
+                        <option value="031">031</option>
+                    </select>
+                    <input type="tel" id="midnumber" value="" size="4">
+                    <span>-</span>
+                    <input type="tel" id="endnumber" value="" size="4">
+                </li>
+                <li>
+                    <label for="">E-mail</label>
+                    <input type="text" id="" value="">
+                    <span>@</span>
+                    <input type="text">
+                    <select id="seection">
+                        <option value="" disabled selected>Direct input</option>
+                        <option value="Naver">naver.com</option>
+                        <option value="Daum">daum.net</option>
+                        <option value="Gmail">gmail.com</option>
+                    </select>
+                </li>
+                <li>
+                    <label>Whether to receive email</label>
+                    <input type="checkbox" id="confirm">
+                    <span>
+                        <label for="confirm">Acceptance</label>
+                    </span>
+                </li>
+                <li>
+                    <label for="">Interest</label>
+                    <div class="inter">
+                        <input type="checkbox" id="movie" value="movie">
+                        <label for="movie">Movie</label>
+                        <input type="checkbox" id="theater" value="theater">
+                        <label for="theater">Theater</label>
+                        <input type="checkbox" id="travel" value="travel">
+                        <label for="travel">Travel</label>
+                        <input type="checkbox" id="mc" value="mc">
+                        <label for="mc">Mountain climbing</label>
+                        <br>
+                        <input type="checkbox" id="vr" value="vr">
+                        <label for="vr">Visiting a restaurant</label>
+                        <input type="checkbox" id="vol" value="vol">
+                        <label for="vol">Volunteer</label>
+                        <input type="checkbox" id="ecc" value="ecc">
+                        <label for="ecc">Etc</label>
+                    </div>
+                </li>
+                <li>
+                    <label for="">Gender</label>
+                    <div class="gen">
+                        <input type="radio" name="gender" id="male" value="1">
+                        <label for="male">Male</label>
+                        <input type="radio" name="gender" id="female" value="2">
+                        <label for="female">Female</label>
+                    </div>
+                </li>
+                <li>
+                    <label for="">Path learned</label>
+                    <select>
+                        <option value="" disabled selected>Choose</option>
+                        <option value="Internet">Internet</option>
+                        <option value="Acquaintance introduction">Acquaintance introduction</option>
+                        <option value="Etc">Etc</option>
+                    </select>
+                </li>
+                <li>
+                    <br>
+                    <label for="comment">Memo</label>
+                    <br>
+                    <textarea rows="5" cols="80" id="comment"></textarea>
+                </li>
+            </ul>
+            <div class="buttons">
+                <button id="button1" type="submit">Sign up</button>
+                <button id="button2" type="reset">Cancel</button>
+            </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>예약 및 만족도 조사 폼</title>
+    <style>
+        body{
+            font-family: sans-serif;
+            background-color: lightgoldenrodyellow;
+            margin: 40px;
+        }
+        h1{
+            text-align: center;
+            margin-bottom: 20px;
+            text-decoration: underline;
+        }
+        form{
+            width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 3px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            background-color: rgb(250, 250, 239);
+        }
+        form .datentime label, .numofbook label, .sati label, span{
+            display: inline-block;
+            width: 150px;
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: 450;
+        }
+        form textarea{
+            margin-left: 150px;
+        }
+        form .buttons{
+            text-align: center;
+        }
+        form button[type="submit"], button[type="reset"]{
+            margin-top: 40px;
+            width: 80px;
+            height: 30px;
+            font-size: 17px;
+            letter-spacing: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>예약 및 만족도 조사 폼</h1>
+    <form action="" method="">
+        <!-- 예약 날짜/시간 : input type 조정 -->
+        <h3>예약 날짜/시간 입력</h3>
+        <div class="datentime">
+            <label for="mon">month:</label>
+            <input type="month" value="2025-08" id="mon"><br>
+            <label for="wee">week:</label>
+            <input type="week" value="2025-w35" id="wee"><br>
+            <label for="dat">date:</label>
+            <input type="date" value="2025-08-31" id="dat"><br>
+            <label for="tim">time:</label>
+            <input type="time" value="15:30" id="tim"><br>
+            <label for="loc">local:</label>
+            <input type="datetime-local" value="2025-08-31T15:30:10" id="loc">
+        </div>
+        <br><hr>
+        <!-- 예약 인원 입력 : spin -->
+        <h3>인원 수 입력</h3>
+        <div class="numofbook">
+            <label for="booked">예약 인원:</label>
+            <input type="number" min="1" max="10" placeholder="1" step="1" id="booked">
+        </div>
+        <br><hr>
+        <!-- 만족도 평가 : slide -->
+        <h3>만족도 평가</h3>
+        <div class="sati">
+            <label for="likecheck">만족도:</label>
+            <input type="range" id="likecheck" min="0" max="100" list="satis" value="0">
+            <datalist id="satis">
+                <option value="10" label="매우 불만족"></option>
+                <option value="50" label="보통"></option>
+                <option value="90" label="매우 만족"></option>
+            </datalist>
+        </div>
+        <br><hr>
+        <!-- 추가 옵션 : checkbox -->
+        <h3>추가 옵션</h3>
+            <span>선호하는 서비스 유형:</span>
+            <input type="checkbox" value="빠른 응답" id="quick" name="service">
+            <label for="quick">빠른 응답</label>
+            <input type="checkbox" value="친절한 서비스" id="kind" name="service">
+            <label for="kind">친절한 서비스</label>
+            <input type="checkbox" value="저렴한 가격" id="cheap" name="service">
+            <label for="cheap">저렴한 가격</label>
+        <br>
+            <span for="visitors">방문 목적:</span>
+            <input type="radio" name="purpose" id="bus" value="업무">
+            <label for="bus">업무</label>
+            <input type="radio" name="purpose" id="hol" value="여가">
+            <label for="hol">여가</label>
+            <input type="radio" name="purpose" id="ex" value="기타">
+            <label for="ex">기타</label>
+        <br>
+        <br>
+        <br><hr>
+        <!-- 의견 작성란 : textarea -->
+        <h3>의견 작성</h3>
+        <textarea rows="14" cols="50" placeholder="의견을 입력하세요" id="comment"></textarea>
+        <br>
+        <!-- 버튼 2가지 -->
+         <div class="buttons">
+            <button type="submit">제출</button>
+            <button type="reset">리셋</button>
+        </div>
+    </form>
+</body>
+</html>

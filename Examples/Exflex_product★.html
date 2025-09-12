@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex 상품목록</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            list-style: none;
+            /* dl, dt, dd 기본으로 여백을 가짐 */
+            margin: 0;
+            padding: 0;
+        }
+        /* 전체 가로 사이즈 지정 */
+        #container{
+            width: 1200px;
+            margin: 20px auto;
+            /* border: 1px solid red;
+            background-color: #f0f0f0; */
+        }
+        /* flex 가로배치 */
+        #container .flex{
+            display: flex;
+            /* 상품 컨텐츠 사이즈가 넘어가면 다음줄로 자동개행 */
+            flex-wrap: wrap;
+            /* 상품 컨텐츠 사이의 여백 */
+            gap: 20px;
+        }
+        /* li의 사이즈를 동등하게 지정 */
+        #container .flex li{
+            /* width 대신 가로사이즈를 동등하게 지정 */
+            flex-basis: 23%;
+        }
+        #container .flex li .mask{
+            /* border: 1px solid blue; */
+            border-radius: 5px;
+            /* 넘친 부분 숨기기 */
+            overflow: hidden;
+            /* stemp를 .mask 부모 위로 배치하기위해
+            부모요소에 position: relative 배치 한다 */
+            position: relative;
+             
+        }
+        /* 이미지 사이즈 */
+        #container .flex li .mask img{
+            display: block;
+            /* 부모사이즈(.mask)의 100% 너비를 가진다 */
+            width: 100%;
+        }
+        #container .flex li .mask .stemp{
+            position: absolute;
+            right: 7px;
+            bottom: 7px;
+        }
+        /* 찜하기 아이콘 css */
+        #container .flex li .mask .stemp svg{
+            border-radius: 50%;
+            background-color: rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+        }
+        /* 가격 취소선 */
+        #container .flex li dl .cancel{
+            /* 취소선 속성 = <s> 태그와 동일 */
+            text-decoration: line-through;
+            color: rgba(0, 0, 0, 0.5);
+        }
+        #container .flex li dl dd .percent{
+            color: rgba(212, 0, 34)
+        }
+        /* after 이용해서 마스크 씌우기 */
+        #container .flex li .mask::after{
+            content: "";
+            /* before, after 가상 클래스는 반드시 부모요소에 position: relative 지정 하고
+            본인이 position: absolute 해야함 */
+            position: absolute;
+            /* 위치 */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.1);
+            
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <ul class="flex">
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale01.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>[++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절]</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale02.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale03.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+            <li>
+                <!-- mask 그룹: 이미지 위에 투명도주기 -->
+                <div class="mask">
+                    <img src="images/sale04.jpg" alt="#">
+                    <!-- stemp 그룹 -->
+                    <div class="stemp">
+                        <svg width="26" height="26"
+                            fill="none" viewBox="0 0 26 26"
+                            class="productKeepButtonResponsive_icon__bre_s"
+                        >
+                        <path
+                            fill="#fff"
+                            fill-rule="evenodd"
+                            d="M7.926 9.094a3.028 3.028 0 012.213-.969c.832 0 1.62.342 2.214.968l-.597.666a2.204 2.204 0 00-3.23 0h-.002c-.889.935-.89 2.455-.001 3.392l.001.002 4.466 4.64 4.61-4.788c.763-.924.722-2.354-.124-3.246a2.207 2.207 0 00-3.232 0l-.002.001-2.108 2.197a.933.933 0 000 1.314.96.96 0 001.366.001l2.05-2.128.593.67-2.054 2.133a1.769 1.769 0 01-2.543 0 1.9 1.9 0 01-.538-1.333c0-.506.195-.98.537-1.33l2.101-2.192a3.033 3.033 0 012.215-.967c.832 0 1.62.342 2.213.969 1.176 1.24 1.238 3.247.152 4.546l-.01.012-5.226 5.427-5.064-5.261c-1.235-1.302-1.235-3.425 0-4.725l.3.333-.3-.332z"
+                            clip-rule="evenodd"
+                        ></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 상품 정보 dl -> dt, dd 이용 -->
+                 <dl>
+                    <dt>++1등급 매장동 명품 투뿔 한우 선물 세트 소고기 구이용 설 명절</dt>
+                    <dd class="cancel"><span>54,500</span>원</dd>
+                    <dd>
+                        <span class="percent"><strong>18</strong>%</span>
+                        <span class="percent"><strong>44,300원</strong></span>
+                    </dd>
+                 </dl>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>

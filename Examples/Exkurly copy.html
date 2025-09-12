@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+    <link rel="stylesheet" href="Estyle/Exkurly.css">
+</head>
+<body>
+    <!-- 헤더 -->
+    <h2>회원가입</h2>
+    <!-- 섹션 1 -->
+    <form action="" method="post">
+        <span class="small_letter1">*필수입력사항</span>
+        <hr id="top_line">
+        <fieldset class="info">
+            <ul>
+                <!-- 아이디 -->
+                <li>
+                    <label class="title" for="userid">아이디<span class="star">*</span></label>
+                    <input type="text" id="userid" placeholder="아이디를 입력해주세요">
+                </li>
+                <!-- 비밀번호 -->
+                <li>
+                    <label class="title" for="userpw">비밀번호<span class="star">*</span></label>
+                    <input type="password" id="userpw" placeholder="비밀번호를 입력해주세요">
+                </li>
+                <!-- 비밀번호 확인 -->
+                <li>
+                    <label class="title" for="userpw_re">비밀번호 확인<span class="star">*</span></label>
+                    <input type="password" id="userpw_re" placeholder="비밀번호를 다시 입력해주세요">
+                </li>
+                <!-- 이름 -->
+                <li>
+                    <label class="title" for="username">이름<span class="star">*</span></label>
+                    <input type="text" id="username" placeholder="이름을 입력해주세요">
+                </li>
+                <!-- 이메일 -->
+                    <li>
+                        <div class="half_width">
+                            <label class="title" for="usermail">이메일<span class="star">*</span></label>
+                            <input type="email" id="usermail" placeholder="예: marketkurly">
+                            <span>@</span>
+                            <select>
+                                <option value="선택하기"disabled selected>선택하기</option>
+                                <option value="naver">naver.com</option>
+                                <option value="gmail">gmail.com</option>
+                                <option value="hanmail">hanmail.com</option>
+                                <option value="kakao">kakao.com</option>
+                                <option value="daum">daum.net</option>
+                                <option value="hotmail">hotmail.com</option>
+                                <option value="yahoo">yahoo.com</option>
+                                <option value="직접입력">직접입력</option>
+                            </select><br>
+                            <span class="small_letter2">이메일을 입력해 주세요.</span>
+                        </div>
+                    </li>
+                    <!-- 휴대폰 -->
+                    <li>
+                        <label class="title" for="userphone">휴대폰<span class="star">*</span></label>
+                        <input type="text" id="userphone" placeholder="숫자만 입력해주세요">
+                        <button type="button" id="button_phone">인증번호 받기</button>
+                        <br>
+                    </li>
+                <!-- 주소 -->
+                <li>
+                    <label class="title" for="useraddress">주소<span class="star">*</span></label>
+                    <button type="button" id="button_add">주소검색</button><br>
+                    <span class="small_letter2">배송사에 따라 상품 정보가 달라질 수 있습니다.</span>
+                </li>
+                <!-- 성별 -->
+                <li>
+                    <label class="title" for="usergender">성별</label>
+                    <input type="radio" name="usergender" id="usergender_male" value="남자">
+                    <label for="usergender_male">남자</label>
+                    <input type="radio" name="usergender" id="usergender_female" value="여자">
+                    <label for="usergender_female">여자</label>
+                    <input type="radio" name="usergender" id="no_answer" value="선택안함" checked>
+                    <label for="no_answer">선택안함</label>
+                    <br>
+                </li>
+                <!-- 생년월일 -->
+                <li>
+                    <div class="birth">
+                        <label class="title">생년월일</label>
+                        <input type="text" id="birthyear" placeholder="YYYY" size="4">
+                        <input type="text" id="birthmonth" placeholder="MM" size="2">
+                        <input type="text" id="birthday" placeholder="DD" size="2">
+                    </div>
+                </li>
+                <!-- 초대 추천인 아이디 -->
+                <li>
+                    <br>
+                    <label class="title" for="friend">추가입력 사항</label>
+                    <input type="radio" name="recommand" id="friend" value="친구추천">
+                    <label for="friend">친구초대 추천인 아이디</label>
+                    <br>
+                </li>
+            </ul>
+        </fieldset>
+        <!-- 섹션 2 -->
+        <hr id="middle_line">
+        <fieldset class="agreement">
+            <ul>
+                <!-- 이용약관동의 -->
+                <li>
+                    <label class="title">이용약관동의*</label>
+                    <input type="checkbox" id="wholeagree">
+                    <label class="head" for="wholeagree">전체 동의합니다.</label><br>
+                    <span class="small_letter3">선택항목에 동의하지 않은 경우도 회원가입 및 일반적인 서비스를 이용할 수 있습니다.</span><br>
+                    <div class="margin_letter">
+                        <input type="checkbox" id="docagree">
+                        <label for="docagree">이용약관 동의</label>
+                        <span class="small_letter4">(필수)</span>
+                        <a class="atag" 
+                            href="https://www.kurly.com/member/signup?internalUrl=%2Fmain">
+                            약관보기> </a>
+                        <input type="checkbox" id="persinfo">
+                        <label for="persinfo">개인정보 수집&이용 동의</label>
+                        <span class="small_letter4">(필수)</span>
+                        <a class="atag" 
+                            href="https://www.kurly.com/member/signup?internalUrl=%2Fmain">
+                            약관보기> </a>
+                        <input type="checkbox" id="marketting">
+                        <label for="marketting">마케팅 광고 활용을 위한 수집 및 이용 동의</label>
+                        <span class="small_letter4">(선택)</span><br><br>
+                        <input type="checkbox" id="freedeliver">
+                        <label for="freedeliver">무료배송, 할인쿠폰 등 해택/정보 수신 동의</label>
+                        <span class="small_letter4">(선택)</span>
+                        <a class="atag" 
+                            href="https://www.kurly.com/member/signup?internalUrl=%2Fmain">
+                            약관보기></a>
+                        <div class="checkbox">
+                            <input type="checkbox" id="sms">
+                            <label for="sms">SMS</label>
+                            <input type="checkbox" id="email">
+                            <label for="email">이메일</label><br><br>
+                        </div>
+                        <input type="checkbox" id="over14">
+                        <label for="over14">본인은 만 14세 이상입니다.</label>
+                        <span class="small_letter4">(필수)</span><br>
+                    </div>
+                </li>
+            </ul>
+        </fieldset>
+        <!-- 가입하기 버튼 -->
+        <div class="btns">
+            <button type="submit">가입하기</button>
+        </div>
+    </form>
+</body>
+</html>

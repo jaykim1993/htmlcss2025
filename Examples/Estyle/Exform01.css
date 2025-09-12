@@ -1,0 +1,100 @@
+@charset "utf-8";
+/* body 전체 css 시작 */
+body{
+    font-family: sans-serif;
+    background-color: #f2f2f3;
+    padding: 20px;
+}
+h3{
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+form{
+    background-color: #fff;
+    padding: 20px;
+    width: 550px;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+/* 전체 css 종료 */
+/* fieldset css 시작 */
+fieldset{
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+legend{
+    font-weight: bold;
+    padding: 0 10px;
+}
+/* fieldset css 종료 */
+/* ul css */
+ul{
+    /* 리스트 앞 기호 제거, 그 자리 채우기 */
+    list-style: none;
+    padding: 0;
+}
+ul li{
+    /* li사이 간격 */
+    margin-bottom: 15px;
+}
+/* title 클래스 label css */
+ul li .title{
+    display: inline-block;
+    width: 80px;
+    font-weight: bold;
+}
+/* item label css */
+ul li.item label{
+    margin-right: 10px;
+}
+ul li.level input[type="text"]{
+    display: inline-block;
+    width: 280px;
+}
+/* input css */
+input[type="text"], input[type="email"], 
+input[type="password"], select{
+    width: 350px;
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+/* radio, checkbox css */
+input[type="radio"], input[type="checkbox"]{
+    margin-right: 5px;
+    cursor: pointer;
+}
+/* 버튼 css */
+.btns{
+    text-align: center;
+}
+.btns button[type="submit"], .btns button[type="reset"]{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+/* 수강신청 버튼 */
+.btns button[type="submit"]{
+    background-color: #4caf4fde;
+    color: #fff;
+}
+/* 수강신청 버튼 hover */
+.btns button[type="submit"]:hover{
+    background-color: #4caf4f;
+}
+/* 다시쓰기 버튼 */
+.btns button[type="reset"]{
+    background-color: #f44336c5;
+    color: #fff;
+    margin-left: 10px;
+}
+/* 수강신청 버튼 hover */
+.btns button[type="reset"]:hover{
+    background-color: #f44336;
+}

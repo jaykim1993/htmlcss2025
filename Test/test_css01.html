@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css연습</title>
+    <style>
+        p.center1{ 
+            color: blue;
+        }
+        p .center2{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <!-- p.center: p태그 자기자신이 center인 경우만 서식적용 -->
+    <p class="center1">이건 파란색</p>
+    <div class="center1">이건 선택안됨</div>
+    <p><span class="center1">이건 선택안됨</span></p>
+
+    <!-- p. center: p태그 안 자식/자손이 center인 경우 모두 적용 -->
+    <p class="center2">이건 선택안됨</p>
+    <p><span class="center2">이건 선택됨</span></p>
+    <p><strong class="center2">이것도 선택됨</strong></p>
+</body>
+</html>

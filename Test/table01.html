@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+    <style>
+        body{
+            font-size: 14px;
+        }
+        table{
+            width: 800px;
+            /* collapse : 테이블 전체 선 곂침 제거 */
+            border-collapse: collapse;
+        }
+        table th, table td{
+            text-align: center;
+            padding: 5px;  
+            border: 1px solid lightgray;
+        }
+        table th{
+            background-color: dodgerblue;
+            color: white;
+        }
+        table caption{
+            text-align: right;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <table border="1">
+        <!-- caption : 표의 제목 -->
+        <caption>부가세(VAT) 포함된 실제 지불금액 입니다.</caption>
+        <tr>
+            <th>상품명</th>
+            <th>월정액</th>
+            <th>세금혜택</th>
+        </tr>
+        <tr>
+            <td>지상파 무제한 즐기기</td>
+            <td>14,300원</td>
+            <td>지상파 3사의 드라마, 예능 프로그램을 가장 빠르게 볼 수 있는 경제적 서비스</td>
+        </tr>
+        <tr>
+            <td>CJENM 무제한 즐기기</td>
+            <td>14,300원</td>
+            <td rowspan="2"></td>
+        </tr>
+        <tr>
+            <td>JTBC 무제한 즐기기</td>
+            <td>7,700원</td>
+        </tr>
+    </table>
+</body>
+</html>

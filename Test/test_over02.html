@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가상클래스 연습</title>
+    <style>
+       .box{
+        border: 5px solid black;
+        text-align: center;
+       }
+       .box div{
+        border: 5px solid black;
+        width: 200px;
+        height: 200px;
+        display: inline-block;
+        margin: 10px;
+       }
+       /* nth-child(): class 이름을 주지 않고 원하는 위치에 css 적용하는 가상 클래스,
+        태크의 종류에 상관없이 작성순서를 그대로 인식 */
+        /* nth-of-type: 태그의 type이 같은 것에 순서를 인식 */
+       .box div:nth-of-type(1){
+        background-color: dodgerblue;
+       }
+       .box div:nth-of-type(3){
+        background-color: khaki;
+       }
+    </style>
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>연습</h1>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+</body>
+</html>

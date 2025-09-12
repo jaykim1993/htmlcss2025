@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>드랍박스 고전버전</title>
+    <style>
+        body{
+            color: #222;
+            line-height: 1.2em;
+        }
+        .dropdown{
+            width: 400px;
+            /* width가 존재해야 가운데 정렬 가능 */
+            margin: 0 auto;
+        }
+        /* 서브메뉴 숨기기 */
+        .dropdown .dropdown-submenu{
+            /* 크기 자체가 완전히 사라짐 */
+            display: none;
+            width: 200px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+        }
+        /* 서브메뉴의 a태그를 세로 배치 원한다.
+            a태그는 inline 요소기에 block으로 변경 */
+        .dropdown .dropdown-submenu a{
+            text-decoration: none;
+            color: #222;
+            display: block;
+            padding: 7px;
+            /* a태그 안에 문자를 가운데 정렬 */
+            text-align: center;
+        }
+        /* 버튼 css */
+        .dropdown-btn{
+            width: 200px;
+            /* border: 1px solid black; */
+            padding: 10px;
+            font-size: 20px;
+            background-color: yellowgreen;
+            /* 버튼의 기본 음영 제거 */
+            border: none;
+            outline: none;
+            cursor: pointer;
+        }
+        /* 버튼을 마우스 호버하면 서브메뉴 나오길 원함 */
+        /* dropdown-submenu는 dropdown-btn의 자식이 아니기에
+            부모인 dropdwon에 호버를 줘야 반응함 */
+            /* => .dropdown-btn:hover + dropdown-submenu로도 작성가능하나
+                가독성 편의로 아래와 같이 한다 */
+        .dropdown:hover .dropdown-submenu{
+            /* 숨긴 화면을 출력원함 */
+            display: block;
+        }
+        /* a태그에 선택되면 배경색 바뀌길 원함 */
+        .dropdown .dropdown-submenu a:hover{
+            background-color: #9c9c9c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="dropdown">
+        <button class="dropdown-btn">개발·프로그래밍</button>
+        <div class="dropdown-submenu">
+        <a href="#">Spring</a>
+        <a href="#">Java</a>
+        <a href="#">JavaScript</a>
+        <a href="#">HTML&CSS</a>
+        <a href="#">Python</a>
+        <a href="#">C++</a>
+        <a href="#">Jsp</a>
+        <a href="#">React</a>
+    </div>
+</div>
+</body>
+</html>

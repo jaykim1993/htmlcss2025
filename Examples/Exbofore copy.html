@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Befor After 출력 연습</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            font-family: sans-serif;
+        }
+        a{
+            text-decoration: none;
+            color:black;
+        }
+       .gnb{
+        /* ul의 list-style:none 지정 할 것 */
+            list-style: none;
+            width: 800px;
+            margin: 50px auto;
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px 50px;
+            /* disply:flex => 가로로 배치 => 반드시 부모에 정의 한다. */
+            display: flex;
+            border:1px solid gray;
+       }
+       .gnb li{
+        /* 모든 li의 사이즈를 동일하게 지정 */
+        flex:1;
+        text-align: center;
+       }
+       .gnb li a{
+            /*before 가상 클래스 부모 요소는  a태그이다.  */
+            position: relative;
+            font-size: 14px;
+       }
+       .gnb li a::before{
+            /* a태그의 자식 */
+            position: absolute;
+            /* 반드시 content:''를 가진다. */
+            content:'';
+            background-color: dodgerblue;
+            height: 2px;
+            width: 0px;
+            bottom: -1px;
+            transition: 0.5s;
+            /* 중앙에서 점점 커지는 애니메이션 */
+            left:50%;
+            transform: translateX(-50%);
+            /* 왼 -> 오 : left:0 */
+            /* 오 -> 왼 : right:0 */
+            
+       }
+       /* a태그 hover하면 밑줄 나옴 */
+       .gnb li a:hover::before{
+            width: 100%;
+       }
+    </style>
+</head>
+<body>
+    <ul class="gnb">
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">SERVICE</a></li>
+        <li><a href="#">PORTFOLIO</a></li>
+        <li><a href="#">CONTACT</a></li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <style>
+        body{
+            padding: 0;
+            margin: 0;  
+        }
+        form{
+            width: 200px;
+            margin: 50px auto;
+            position:relative;
+        }
+        /* 체크박스 숨기기 */
+        form input[type="checkbox"]{
+            display: none;
+        }
+        /* 새롭게 체크박스 만들기
+            라벨 앞에 인풋박스가 존재했기 때문에 before사용
+            존재하지 않는 가상의 태그에 내가 원하는 그림을 도화지위에
+            그리는 방식 */
+        label{
+           display: inline-block;
+        }
+        input{
+            opacity: 0;
+        }
+        form label::before{
+            display: block;
+            content: '\f058';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            border: 1px solid #333;
+            color: white;
+            border-radius: 50%;
+            font-size: 12px;
+            margin-right: 5px;
+            
+        }
+        label{
+            display: flex;
+            /* 세로로 가운데 정렬 */
+            align-items: center;
+            cursor: pointer;
+        }
+        /* checked는 인풋만 가질 수 있는 가상 클래스
+            => 인풋에 체크박스를 체크하면 라벨의 before가상 클래스가
+            색이 변경되어야 함 */
+        input:checked[type="checkbox"] + label::before{
+            color: rgb(0, 0, 0);
+            border-color: black;
+        }
+    </style>
+</head>
+    <body>
+        <form>
+            <input type="checkbox" id="html" />
+            <label for="html">HTML</label>
+            <input type="checkbox" id="css" />
+            <label for="css">CSS</label>
+            <input type="checkbox" id="jq" />
+            <label for="jq">jQuery</label>
+            <input type="checkbox" id="react" />
+            <label for="react">React</label>
+            
+        </form>
+    </body>
+</html>

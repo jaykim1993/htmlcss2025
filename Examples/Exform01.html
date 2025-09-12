@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>여름방학 특강 신청</title>
+    <link rel="stylesheet" href="Estyle/Exform01.css">
+</head>
+<body>
+    <!-- h3, form => 형제 사이 -->
+    <h3>여름방학 특강 신청하기</h3>
+    <form action="" method="post">
+        <!-- 교육과정 -->
+        <fieldset>
+            <legend>교육과정</legend>
+            <!-- ul은 자식을 li만 가진다 -->
+            <ul>
+                <li class="level">
+                    <label class="title">영어회화</label>
+                    <!-- input 태그 내 readonly속성은 읽기만 가능 -->
+                    <input type="text" value="오전 9:00~11:00" readonly>
+                    <span>(초급레벨)</span>
+                </li>
+            </ul>
+        </fieldset>
+        <!-- 신청자 기본 정보 -->
+        <fieldset>
+            <legend>신청자 기본 정보</legend>
+            <ul>
+                <li>
+                    <label class="title" for="username">이름</label>
+                    <input type="text" id="username">
+                </li>
+                <li>
+                    <label class="title" for="usermail">이메일</label>
+                    <input type="email" id="usermail">
+                </li>
+                <li>
+                    <label class="title" for="userpw">비밀번호</label>
+                    <input type="password" id="userpw">
+                </li>
+                <!-- select 이용 학과 선택 -->
+                <li>
+                    <label class="title">학과</label>
+                    <select>
+                        <option value="" disabled selected>학과를 선택하세요</option>
+                        <option value="컴퓨터공학과">컴퓨터공학과</option>
+                        <option value="국어국문학과">국어국문학과</option>
+                        <option value="영어영문학과">영어영문학과</option>
+                        <option value="전자융합과">전자융합과</option>
+                    </select>
+                </li>
+                <!-- radio 성별 선택 -->
+                <!--
+                class 이름이 여러개인 경우
+                맨 앞은 공통의 css적용을 위한 클래스,
+                이후는 각자의 css를 적용가능
+                -->
+                <li class="item gender">
+                    <!-- span 쓰는 이유: label이 많아 제목줄이 헷갈리기 때문 -->
+                    <span class="title">성별</span>
+                    <!-- input 내 checked는 기본 선택을 의미 -->
+                    <input type="radio" name="gender" id="man" checked>
+                    <label for="man">남자</label>
+                    <input type="radio" name="gender" id="female">
+                    <label for="feman">여자</label>
+                </li>
+                <!-- checkbox 관심사 선택 -->
+                <li class="item hobby">
+                    <span class="title">관심사</span>
+                    <input type="checkbox" name="hobby" id="travel">
+                    <label for="travel">여행</label>
+                    <input type="checkbox" name="hobby" id="game">
+                    <label for="game">게임</label>
+                    <input type="checkbox" name="hobby" id="perfo">
+                    <label for="perfo">공연</label>
+                    <input type="checkbox" name="hobby" id="exercise">
+                    <label for="exercise">운동</label>
+                    <input type="checkbox" name="hobby" id="etc">
+                    <label for="etc">기타</label>
+                </li>
+            </ul>
+        </fieldset>
+        <!-- 신청/취소 버튼 -->
+        <div class="btns">
+            <button type="submit">수강신청</button>
+            <button type="reset">다시쓰기</button>
+        </div>
+    </form>
+</body>
+</html>

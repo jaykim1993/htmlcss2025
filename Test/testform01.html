@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form 태그</title>
+</head>
+<body>
+     <!-- form : 온라인 서식 -->
+     <!--action: 이동하는 페이지 주소  -->
+     <!-- method: 전송하는 방식 post(숨김), get(보임) -->
+    <form name="sForm" action="https://search.naver.com/search.naver" method="get">
+        <input name="query" type="text">
+        <input type="submit" value="검색">
+     </form>
+    <!-- select: 드롭다운 목록
+            스마트 UI에 터치스크린으로 사용가능
+            실무에서 많이 사용
+            <select>
+                <option>국어</option>
+            </select>
+            selected : 선택
+            disabled : 비활성화
+            단, 목록에 없는 값은 선택불가능 -> datalist는 추가가능
+    -->
+     <br>
+     <form>
+        <select>
+            <option value="" disabled selected>Familiy Site</option>
+            <option value="건축사무소">건축사무소</option>
+            <option value="시공사무소">시공사무소</option>
+            <option value="설계사무소">설계사무소</option>
+        </select>
+     </form>
+    <!-- datalist: 드롭다운 목록
+            사용자가 값을 선택하거나 직접 입력할 수 있음
+            모바일에서 브라우저마다 지원이 다를 수 있기에
+            UI 터치스크린, 어떤 경우는 터치스크린 NO
+            실무에서는 제한적으로 사용한다.
+    -->
+    <label for="age">당신이 좋아하는 반려동물은?</label>
+    <input type="text" list="age_options">
+    <datalist id="age_options">
+        <option value="고양이"></option>
+        <option value="강아"></option>
+        <option value="기린"></option>
+        <option value="고라니"></option>
+    </datalist>
+    <!-- input 태그에 날짜, 시간, type 이용 -->
+    <h3>시간 정보 입력 input type</h3>
+    <form action="" method="">
+        month: <input type="month"><br/>
+        week: <input type="week"><br/>
+        date: <input type="date"><br/>
+        time: <input type="time"><br/>
+        local: <input type="datetime-local"><br/>
+     </form>
+     <!-- input 태그에 type="number" 이용한 스핀버튼 -->
+    <h3>스핀버튼</h3>
+    <input type="number" min="0.0" max="10.0" step="0.5" value="0.0"/>
+    </br>
+    <h3>슬라이드버튼</h3>
+    <!-- input 태그에 type="range" 이용한 슬라이드 버튼 -->
+     <input type="range" min="0" max="100" list="temp" value="0">
+     <datalist id="temp">
+        <option value="10" label="Low">
+        <option value="50" label="Medium">
+        <option value="90" label="High">
+     </datalist>
+</body>
+</html>

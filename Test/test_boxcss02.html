@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박스 모델</title>
+    <style>
+        /* 전체 모든 태그에 적용 */
+        *{
+            box-sizing: border-box;
+        }
+        .box1{
+            /* width 600 + border 20(10+10) =620px */
+            /* 단, 원래 가지고 있는 width값을 가지려면 
+            box-sizing: border-box; 를 사용해야 한다.
+            (다만, box-sizing: border-box; 를 사용하면
+            padding과 border가 포함된 상태로 width를 계산되고, 
+            안에 텍스트가 줄어든다) */
+            width: 600px;
+            height: 50px;
+            padding: 10px;
+            border: 10px solid red;
+            text-align: center;
+            color: #333;
+            /* 높이만큼 line-height 주면 텍스트가 정가운데로 감
+            line-height: 40px; */
+        }
+        .box2{
+            width: 600px;
+            height: 50px;
+            border: 10px solid red;
+            /* box-sizing: border-box; */
+            text-align: center;
+            color: #333;
+            /* 높이만큼 line-height 주면 텍스트가 정가운데로 감 */
+            line-height: 30px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="box1">box1box1box1box1</div>
+    <div class="box2">box-sizing</div>
+</body>
+</html>

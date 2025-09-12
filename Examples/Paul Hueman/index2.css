@@ -1,0 +1,150 @@
+@charset "UTF-8";
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: url("Images/mainwoman.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+/* 헤더 */
+header{
+    width: 100%;
+    height: 150px;
+    background-color: transparent;
+    position: fixed;
+}
+/* 헤더-좌측(언어설정) */
+.h_top_left{
+    height: 100px;
+    width: 300px;
+    background-color: transparent;
+    position: absolute;
+    left: 22px;
+    top: 16px;
+    display: inline;
+    text-align: left;
+}
+.h_top_left select{
+    color: #444;
+    font-size: 12px;
+    border: none;
+    background-color: transparent;
+    
+}
+/* 헤더-탑(로고) */
+.h_top_mid{
+    height: 40px;
+    background-color: transparent;
+    position: absolute;
+    top:45px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    display: flex;
+    justify-content: center;
+}
+/* 헤더-우측(유저 로그인) */
+.h_top_right{
+    height: 100px;
+    width: 300px;
+    background-color: transparent;
+    position: absolute;
+    right: 22px;
+    top: 16px;
+    display: inline;
+    text-align: right;
+}
+.h_top_right a{
+    text-decoration: none;
+    margin: 5px;
+    color: #444;
+    font-size: 12px;
+    transition: 0.3s;
+}
+.h_top_right input[type="text"]{
+    outline: none;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid black;
+}
+.h_top_right input[type="text"]::placeholder{
+    font-size: 11px;
+}
+/* 헤더-하단(리스트) */
+.h_bottom{
+    height: 50px;
+    width: 100%;
+    position: absolute;
+    top: 130px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    gap: 7%;
+   
+}
+.h_bottom a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+}
+/* 바디(사이즈만 갖음) */
+body{
+    height: 640px;
+    width: 100%;
+    background-color: transparent;
+}
+/* 풋터 */
+footer{
+    height: 120px;
+    width: 100%;
+    position: absolute;
+    background-color: #444;
+    bottom: 0;
+}
+/* 풋터-탑(저작권 표기) */
+footer .f_top{
+    color: #ffffffab;
+    font-size: 13px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+/* 풋터-좌측하단(정책) */
+.f_bottom_left{
+    height: 20px;
+    width: 300px;
+    background-color: transparent;
+    margin-top: 50px;
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+}
+.f_bottom_left a{ 
+    text-decoration: none;
+    width: 100px;
+    margin-right: 14px;
+    color: #ffffffab;
+    font-size: 13px;}
+/* 풋터-우측하단(sns) */
+.f_bottom_right{
+    height: 20px;
+    width: 300px;
+    background-color: transparent;
+    margin-top: 50px;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    text-align: right;
+}
+.f_bottom_right a{
+    text-decoration: none;
+    width: 100px;
+    margin-left: 20px;
+    color: #ffffffab;
+    font-size: 20px;
+    
+}

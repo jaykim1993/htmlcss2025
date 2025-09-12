@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+    /* 부모요소는 position: relative */
+    /* 자식요소는 position: absolute */
+     .parent{
+        /* 부모요소 relative 존재하지 않으면
+        무조건 body가 부모가 된다*/
+        position: relative;
+        height: 700px;
+        width: 600px;
+        background-color: dodgerblue;
+        margin: 0 auto;
+     }
+     .child{
+        /* 자식요소 */
+        position: absolute;
+        /* 좌표입력: left, right, top, bottom
+            position 속성과 함께 사용 */
+        /* 가운데로 위치시키려면 
+        left: 50%, right: 50%
+        transform: translate(-50%, -50%) */
+        /* left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%); */
+        left: 100%;
+        top: 100%;
+        height: 200px;
+        width: 200px;
+        background-color: crimson;
+     }
+     </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child"></div>
+    </div>
+</body>
+</html>

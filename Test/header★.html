@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naver 쇼핑 해더 만들기</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        /* 공통 css */
+        *{
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        /* a{
+            text-decoration: none;
+            color: black;
+        } */
+        /* 헤더 전체 */
+        .header-wrap{
+            width: 1200px;
+            
+            border: 1px solid rgb(255, 0, 0);
+            font-family: sans-serif;
+            margin: 0 auto;
+        }
+        .header-wrap #header .head-top{
+            border: 1px solid rgb(4, 0, 255);
+            display: flex;
+            /* 가로 위치 가운데 + 사이 띄우기 */
+            justify-content: space-between;
+            /* 세로의 가운데 정렬 */
+            align-items: center;
+            padding: 5px 10px;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+        /* 해더 맨위부분 */
+        .head-top ul{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        /* 해더 중간부분 */
+        .head-center{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 10px;
+            border: 1px solid orange;
+        }
+        .head-center form input{
+            width: 500px;
+            padding: 10px 15px;
+            /* 왼쪽만 둥근모양 */
+            border-radius: 4px 0 0 4px;
+            outline: none;
+        }
+          .head-center form button{
+            padding: 0 15px;
+            border: none;
+            background-color: transparent;
+            cursor: pointer;
+          }
+          .head-center form button i{
+            font-size: 18px;
+            color: #333;
+          }
+        section .sidemenu ul{
+            display: flex;
+            width: 100px;
+            border: 1px solid black;
+            justify-content: space-between;
+            align-items: center;
+            background-color: yellow;
+            text-align: center;
+        }
+        section .sidemenu ul li span{
+            display: block;
+        }
+        /* 해더 하단부분 */
+        .head-btm{
+            border: 1px solid green;
+            padding: 10px;
+            
+        }
+        .head-btm .gnb{
+            display: flex;
+            justify-content: flex-start;
+            gap: 30px;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- header naver store -->
+     <div class="header-wrap">
+        <header id="header">
+            <!-- header 맨위부분 -->
+             <div class="head-top">
+                <ul class="link01">
+                    <li><i class="fa-solid fa-leaf"></i></li>
+                    <li>
+                        <i class="fa-solid fa-naira-sign"></i>
+                        <span>네이버페이</span>
+                    </li>
+                </ul>
+                    <ul class="link02">
+                        <li><span>로그인</span></li>
+                        <li><i class="fa-solid fa-bars"></i></li>
+                </ul>
+             </div>
+            <!-- header 중간부분 -->
+                 <div class="head-center">
+                    <h3 class="logo"><i class="fa-solid fa-store"></i>스토어</h3>
+                    <!-- 검색은 DB로 전송해야 하므로 form 태그 이용 -->
+                     <form action="#" method="get">
+                        <input type="text" class="inptxt" name="search" id="search" placeholder="상품명 또는 브랜드명을 입력">
+                        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                     </form>
+                     <section>
+                        <div class="sidemenu">
+                            <ul>
+                                <li>
+                                    <i class="fa-solid fa-table"></i>
+                                    <span>카테고리</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-user"></i>
+                                    <span>마이쇼핑</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-bag-shopping"></i>
+                                    <span>장바구니</span>
+                                </li>
+                            </ul>
+                        </div>
+                     </section>
+                 </div>
+            <!-- header 아랫부분 -->
+                <nav class="head-btm">
+                    <ul class="gnb">
+                        <li class="chk">오늘행사</li>
+                        <li class="chk">FOR YOU</li>
+                        <li class="chk">선물대첩</li>
+                        <li class="chk">베스트</li>
+                        <li class="chk">N배송</li>
+                        <li class="chk">패션뷰티</li>
+                    </ul>
+                </nav>
+
+        </header>
+     </div>
+</body>
+</html>

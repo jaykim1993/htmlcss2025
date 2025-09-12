@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test07</title>
+</head>
+<body>
+    <h1>성별 선택</h1>
+    <form action="" method="post">
+        <!-- <ul> : 부모 <li> : 자식 -->
+        <ul>
+            <li>
+                <input type="radio" name="gender" id="ge1" />
+                <label for="ge1">남성</label>
+            </li>
+            <li>
+                <input type="radio" name="gender" id="ge2" />
+                <label for="ge2">여성</label>
+            </li>
+            <li>
+                <input type="radio" name="gender" id="ge3" />
+                <label for="ge3">기타</label>
+            </li>
+            <li>
+                <!-- <select> -> <option> : 콤보상자로 선택 -->
+                <!-- <option>태그의 속석중 disabled : 비활성화 -->
+                <!-- <option>태그의 속석중 selected : 기본선택 -->
+                <!-- disabled selected=> 처음 안내 문구로 보이지만 선택 할 수 없다 -->
+                <select name="age">
+                    <option value="" disabled selected>나이를 선택하세요.</option>
+                    <option value="10">10대</option>
+                    <option value="20">20대</option>
+                    <option value="30">30대</option>
+                </select>
+            </li>
+        </ul>
+        <input type="submit" value="전송" />
+    </form>
+</body>
+</html>

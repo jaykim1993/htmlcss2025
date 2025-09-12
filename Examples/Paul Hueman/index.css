@@ -1,0 +1,144 @@
+@charset "utf-8";
+
+ *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    background-image: url("Images/paulhueman_main.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+     position: relative;
+}
+/* 헤더 css */
+.container header{
+    height: 250px;
+    width: 100%;
+    /* background-color: ivory; */
+    overflow: hidden;
+    position: fixed;
+}
+/* 좌상단 css */
+.header_top_left{
+    height: 40px;
+    width: 400px;
+    margin-top: 20px;
+    margin-left: 20px;
+    /* background-color: ivory; */
+    float: left;
+    line-height: 40px;
+}
+.header_top_left select{
+    color: #444;
+    font-size: 13px;
+    border: none;
+    background-color: transparent;
+    
+}
+/* 우상단 css */
+.header_top_right{
+    height: 40px;
+    width: 400px;
+    margin-top: 20px;
+    margin-right: 20px;
+    /* background-color: ivory; */
+    float: right;
+    line-height: 40px;
+}
+.header_top_right a{
+    text-decoration: none;
+    margin: 20px;
+    color: #444;
+    font-size: 13px;
+    transition: 0.3s;
+}
+input[type="text"]{
+    outline: none;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid black;
+}
+
+.header_top_right a:hover{
+    text-decoration: underline;
+}
+/* 헤더 로고 부분 css */
+.header_middle_logo{
+    margin-top: 30px;
+    height: 100px;
+    /* background-color: ivory; */
+    text-align: center;
+}
+.header_middle_logo img{
+    width: 200px;
+}
+/* 헤더 하단부 css */
+.header_bottom_navi{
+    margin-top: 50px;
+    height: 70px;
+    /* background-color: ivory; */
+    text-align: center;
+}
+.header_bottom_navi a{
+    text-decoration: none;
+    margin: 70px;
+    font-size: 20px;
+    color: #444;
+    padding-bottom: 15px;
+}
+.header_bottom_navi a:hover{
+    border-bottom: 3px solid #444;
+}
+
+/* 섹션 css */
+.container section{
+    
+    /* background-color: #fff; */
+}
+/* 풋터 css */
+.container footer{
+    padding-top: 30px;
+    padding-left: 30px;
+    width: 100%;
+    height: 200px;
+    background-color: rgb(99, 99, 99);
+    position: absolute;
+    bottom: 0;
+}
+.copyright p{
+    color: #ffffffab;
+    font-size: 13px;
+}
+
+.bottom_left{
+    height: 40px;
+    width: 400px;
+    background-color: rgb(99, 99, 99);
+    margin-top: 50px;
+    float: left;
+}
+.bottom_left a{
+    text-decoration: none;
+    width: 100px;
+    margin-right: 14px;
+    color: #ffffffab;
+    font-size: 13px;
+}
+.bottom_right{
+    height: 40px;
+    width: 170px;
+    background-color: rgb(99, 99, 99);
+    margin-top: 50px;
+    float: right;
+    
+}
+.bottom_right a{
+    text-decoration: none;
+    width: 100px;
+    margin-left: 20px;
+    color: #ffffffab;
+    font-size: 20px;
+}

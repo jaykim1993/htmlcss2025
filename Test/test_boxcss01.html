@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박스 모델</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            border: 10px solid orange;
+            background-color: dodgerblue;
+            /* div 가로 배치 */
+            float: left;
+            text-align: center;
+            color: white;
+            /* 높이만큼 line-height 주면 텍스트가 정가운데로 감 */
+            line-height: 200px;
+        }
+        /* border-radious 모양 변형 */
+        .box1{
+            /* 상하좌우 모두 같은 크기 */
+            border-radius: 20px;
+        }
+        .box2{
+            /* 50% => 정원모양 */
+            border-radius: 50%;
+        }
+        .box3{
+            border-radius: 50px;
+        }
+        .box4{
+            /* 좌상, 우상, 우하, 좌하 */
+            border-radius: 50px 0 50px 0;
+        }
+        .box5{
+            border-radius: 20px 0 0 0;
+        }
+        .box6{
+            border-radius: 200px 200px 200px 0;
+        }
+        .box7{
+            border-radius: 200px 0 200px 0;
+        }
+        .box8{
+            border-radius: 100px 100px 0 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="box1">box1</div>
+    <div class="box2">box2</div>
+    <div class="box3">box3</div>
+    <div class="box4">box4</div>
+    <div class="box5">box5</div>
+    <div class="box6">box6</div>
+    <div class="box7">box7</div>
+    <div class="box8">box8</div>
+</body>
+</html>

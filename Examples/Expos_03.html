@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example_23</title>
+    <style>
+        /* 부모 css */
+        .parent{
+            width: 600px;
+            height: 300px;
+            margin: 300px;
+            border: 2px solid red;
+            position: relative;
+        }
+        /* 자식 공통 css */
+        .parent .child1, .child2{
+            width: 200px;
+            height: 100px;
+            border: none;
+            position: absolute;
+            line-height: 100px;
+            text-align: center;
+            color: white;
+            font-size: 40px;
+        }
+        .parent .child1{background-color: yellow;}
+        .parent .child2{background-color: dodgerblue;}
+        /* inside 개별 css */
+        .parent .inside1{top: 0; left: 0;}
+        .parent .inside2{bottom: 0; left: 0;}
+        .parent .inside3{top: 0; right: 0;}
+        .parent .inside4{bottom: 0; right: 0;}
+        /* outside 개별 css */
+        .parent .outside1{top: 0; right: 100%;}
+        .parent .outside2{bottom: 100%; left: 0;}
+        .parent .outside3{bottom: 100%; right: 0;}
+        .parent .outside4{top: 0; left: 100%;}
+        .parent .outside5{bottom: 0; left: 100%;}
+        .parent .outside6{top: 100%; right: 0;}
+        .parent .outside7{top: 100%; left: 0;}
+        .parent .outside8{bottom: 0; right: 100%;}
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child1 inside1"></div>
+        <div class="child1 inside2"></div>
+        <div class="child1 inside3"></div>
+        <div class="child1 inside4"></div>
+        <div class="child2 outside1">1</div>
+        <div class="child2 outside2">2</div>
+        <div class="child2 outside3">3</div>
+        <div class="child2 outside4">4</div>
+        <div class="child2 outside5">5</div>
+        <div class="child2 outside6">6</div>
+        <div class="child2 outside7">7</div>
+        <div class="child2 outside8">8</div>
+    </div>
+</body>
+</html>

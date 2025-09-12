@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시멘틱 태크</title>
+    <style>
+        .container{
+            width: 1200px;
+            border: 1px solid red;
+            margin: auto;
+        }
+        /* 헤더부분 */
+        .container header{
+            background-color: skyblue;
+            /* 자식이 float이면 부모의 높이를 잃는다
+            => overflow: hidden 준다 */
+            overflow: hidden;
+        }
+        /* 해더 내 article 공통 css */
+        .container header article{
+            background-color: gray;
+            width: 300px;
+            height: 100px;
+        }
+        .container header article.logo{
+            float: left;
+        }
+        .container header article.navi{
+            float: right;
+        }
+        /* section 공통 css */
+        .container .box1{
+            background-color: yellowgreen;
+            height: 300px;
+        }
+        .container .box2{
+            background-color: yellowgreen;
+            overflow: hidden;
+        }
+        .container .box2 article{
+            width: 33.33%;
+            height: 300px;
+            float: left;
+        }
+        .container .box2 article.sub1{
+            background-color: lightgray;
+        }   
+        .container .box2 article.sub2{
+            background-color: lightpink;
+        }
+        .container .box2 article.sub3{
+            background-color: lightslategray;
+        }
+        /* footer css */
+        .container footer{
+            background-color: skyblue;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 시멘틱 태그는 html5부터 표준화 됨 -->
+    <!-- 레이아웃 와이어프레임 작성 -->
+    <!-- 최상위 부모 전체 태그 -->
+    <div class="container">
+        <!-- 머리글 부분(로고, 로그인, 검색..) -->
+        <header>
+            <article class="logo"></article>
+            <article class="navi"></article>
+        </header>
+        <!-- 컨텐츠별 영역 -->
+        <section class="box1"></section>
+        <section class="box2">
+            <article class="sub1"></article>
+            <article class="sub2"></article>
+            <article class="sub3"></article>
+        </section>
+        <!-- 바닥글, 작성자의 정보 -->
+        <footer>
+        </footer>
+    </div>
+</body>
+</html>

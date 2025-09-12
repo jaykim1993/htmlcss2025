@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test04</title>
+     <link rel="stylesheet" href="test04.css">
+</head>
+<body>
+    <table border="1">
+        <!-- <caption> : 표전체의 제목 -->
+        <caption>2025년 8월 상점 매출표</caption>
+        <thead>
+            <!-- <tr> : 가로줄(행) -->
+            <tr>
+                <!-- <th> : 제목(필드명, 헤드) -->
+                 <th scope = "col">상품명</th>
+                 <th scope = "col">단가</th>
+                 <th scope = "col">수량</th>
+                 <th scope = "col">합계</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope = "row">아메리카노</th>
+                <td>3,000원</td>
+                <td>10</td>
+                <td>30,000원</td>
+            </tr>
+            <tr>
+                <th scope = "row">카페라떼</th>
+                <td>3,500원</td>
+                <td>5</td>
+                <td>17,500원</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th scope = "row">총 매출</th>
+                <td></td>
+                <td></td>
+                <td>47,500원</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

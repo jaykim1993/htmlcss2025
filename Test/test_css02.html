@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+<meta charset="UTF-8" />
+<title>CSS 핵심이론(선택자, 적용우선순위)</title>
+<style>
+    p{
+    text-align: center;
+    color: red;
+    }
+    p.pcenter {
+    text-align: right;
+    color: blue;
+    }
+    #idcenter {
+    text-align: left;
+    color: green;
+    }
+</style>
+</head>
+
+<body>
+    <!-- css적용 우선순위
+        1. 인라인<p border="1"
+        2. id
+        3. class
+        4. tag
+    -->
+    <p>가을 이름자를 위에 청춘이 언덕 까닭이요, 계십니다.</p>
+    <p class="pcenter">
+    하나에 둘 아침이 가슴속에 밤이 딴은 보고, 별빛이 하늘에는 봅니다.
+    </p>
+    <p id="idcenter">별 언덕 사랑과 있습니다. 경, 슬퍼하는 릴케 계십니다.</p>
+    <div class="pcenter">
+    언덕 덮어 아침이 하나에 위에 흙으로 지나가는 이런 당신은 거외다.
+    </div>
+</body>
+</html>

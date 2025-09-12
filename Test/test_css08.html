@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css연습</title>
+    <style>
+        .text{
+            width: 300px;
+            height: 40px;
+            border: 1px solid black;
+            text-align: right;
+            /* 쓰기 방향을 오->왼 */
+            direction: rtl;
+            /* 들여쓰기 */
+            text-indent: 30px;
+            /* 자동개행 nowrap: 자동개행 안됨 */
+            white-space: nowrap;
+            /* 넘친 텍스트 감춤 */
+            overflow: hidden;
+            /* 잘린 문자부분 ...처리 */
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body>
+    <p class="text">
+        css 속성들을 활용해서 택스트가 어떻게 정렬되고 잘리는지 확인한다
+    </p>
+</body>
+</html>

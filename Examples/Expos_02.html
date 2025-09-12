@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expos_02</title>
+    <style>
+        .box1{
+            width: 200px;
+            height: 200px;
+            background-color: dodgerblue;
+            /* 박스2의 부모요소 */
+            position: relative;
+            text-align: center;
+            margin: 0 auto;
+        }
+        .box1 .box2{
+            width: 100px;
+            height: 100px;
+            background-color: palevioletred;
+            margin: auto;
+            /* 박스1의 자식요소 */
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style> 
+</head>
+<body>
+    <div class="box1">box1
+        <div class="box2">box2</div>
+    </div>
+</body>
+</html>
